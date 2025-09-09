@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg2"
+   width="200"
+   height="200"
+   viewBox="0 0 200 200"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs6">
+    <linearGradient
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(118.74602,64.742432,64.742432,-118.74602,82.45911,100.55005)"
+       spreadMethod="pad"
+       id="linearGradient26">
+      <stop
+         style="stop-opacity:1;stop-color:#008272"
+         offset="0"
+         id="stop22" />
+      <stop
+         style="stop-opacity:1;stop-color:#95c11f"
+         offset="1"
+         id="stop24" />
+    </linearGradient>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath36">
+      <path
+         d="M 0,0 H 283.465 V 283.465 H 0 Z"
+         id="path34" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath64">
+      <path
+         d="M 0,0 H 283.465 V 283.465 H 0 Z"
+         id="path62" />
+    </clipPath>
+    <linearGradient
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(124.35932,25.753571,25.753571,-124.35932,74.582077,44.735912)"
+       spreadMethod="pad"
+       id="linearGradient100">
+      <stop
+         style="stop-opacity:1;stop-color:#008272"
+         offset="0"
+         id="stop96" />
+      <stop
+         style="stop-opacity:1;stop-color:#95c11f"
+         offset="1"
+         id="stop98" />
+    </linearGradient>
+  </defs>
+  <g
+     id="g8"
+     transform="matrix(1.3333333,0,0,-1.33333333333,-88,290)">
+    <g
+       id="g10">
+      <g
+         id="g12">
+        <g
+           id="g18">
+          <g
+             id="g20">
+            <path
+               d="m 70.583,141.732 c 0,-39.295 31.854,-71.149 71.149,-71.149 v 0 c 39.295,0 71.15,31.854 71.15,71.149 v 0 c 0,39.295 -31.855,71.15 -71.15,71.15 v 0 c -39.295,0 -71.149,-31.855 -71.149,-71.15"
+               style="fill:url(#linearGradient26);stroke:none"
+               id="path28" />
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       id="g30">
+      <g
+         id="g32"
+         clip-path="url(#clipPath36)">
+        <g
+           id="g38"
+           transform="translate(141.2266,194.3745)">
+          <path
+             d="m 0,0 c -3.528,2.915 -7.415,5.913 -15.033,7.672 -10.968,2.532 -22.143,-4.929 -24.546,-15.338 -0.867,-3.706 -0.199,-7.406 1.574,-10.456 -0.013,0.088 1.106,-2.01 1.093,-1.922 -1.913,13.408 18.64,17.008 18.64,17.008 0,0 -19.175,-6.178 -15.531,-20.126 1.655,-1.376 2.67,-1.195 4.909,-1.719 6.813,-1.595 13.782,1.966 16.482,8.422 C -7.594,-5.598 -5.867,-2.847 0,0"
+             style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path40" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g42"
+       transform="translate(133.0212,121.0307)">
+      <path
+         d="M 0,0 -8.367,8.367 0,16.734"
+         style="fill:none;stroke:#ffffff;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path44" />
+    </g>
+    <g
+       id="g46"
+       transform="translate(125.4623,129.3976)">
+      <path
+         d="M 0,0 H 33.348"
+         style="fill:none;stroke:#ffffff;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path48" />
+    </g>
+    <g
+       id="g50"
+       transform="translate(150.4434,105.1567)">
+      <path
+         d="M 0,0 8.367,8.367 0,16.734"
+         style="fill:none;stroke:#ffffff;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path52" />
+    </g>
+    <g
+       id="g54"
+       transform="translate(158.0023,113.5236)">
+      <path
+         d="M 0,0 H -33.348"
+         style="fill:none;stroke:#ffffff;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path56" />
+    </g>
+    <g
+       id="g58">
+      <g
+         id="g60"
+         clip-path="url(#clipPath64)">
+        <g
+           id="g66"
+           transform="translate(102.2374,165.1602)">
+          <path
+             d="m 0,0 c -4.458,-7.139 -7.034,-15.574 -7.034,-24.611 0,-25.697 20.832,-46.529 46.529,-46.529 25.697,0 46.529,20.832 46.529,46.529 0,13.876 -6.074,26.334 -15.709,34.859"
+             style="fill:none;stroke:#ffffff;stroke-width:5.046;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path68" />
+        </g>
+        <g
+           id="g70"
+           transform="translate(133.1333,145.7938)">
+          <path
+             d="m 0,0 c 0.194,3.121 0.29,6.473 -1.797,11.39 -3.005,7.079 -11.616,10.26 -18.335,7.408 -2.397,-1.009 -4.173,-2.864 -5.147,-5.069 0.044,0.042 -0.667,-1.419 -0.623,-1.376 6.642,6.442 16.886,-3.472 16.886,-3.472 0,0 -11.115,8.117 -17.361,0.502 -0.096,-1.468 0.411,-1.956 1.021,-3.404 1.855,-4.407 6.621,-6.829 11.274,-5.728 C -6.144,1.949 -3.929,2.1 0,0"
+             style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path72" />
+        </g>
+        <g
+           id="g74"
+           transform="translate(157.1917,170.7993)">
+          <path
+             d="m 0,0 6.418,-6.647 c 3.545,-3.67 9.395,-3.772 13.065,-0.228 l 5.799,5.6 C 28.953,2.27 29.055,8.12 25.51,11.79 l -6.418,6.647 z"
+             style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path76" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g78"
+       transform="translate(158.6185,180.0326)">
+      <path
+         d="M 0,0 10.632,-11.009"
+         style="fill:none;stroke:#ffffff;stroke-width:6.56;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path80" />
+    </g>
+    <g
+       id="g82"
+       transform="translate(167.2998,188.416)">
+      <path
+         d="M 0,0 10.632,-11.009"
+         style="fill:none;stroke:#ffffff;stroke-width:6.56;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path84" />
+    </g>
+  </g>
+</svg>
