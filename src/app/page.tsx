@@ -1,5 +1,5 @@
-import Topbar from "@/app/components/Topbar";
-import CompanyCard, {CompanyCardProps} from "@/app/components/CompanyCard";
+import Topbar from "@/components/Topbar";
+import CompanyCard, {CompanyCardProps} from "@/components/CompanyCard";
 
 const companies : CompanyCardProps[] = [
   {
