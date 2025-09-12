@@ -15,7 +15,7 @@ With the slogan "Too much to loose" the App aims to solve the problem of Compani
 
 ## User Interface / Design
 
-The UI is aimed towards a Modern Social-Media / iOS Style. Don't ask me why i dindn't write an iOS-App directly (i like the web) :)
+The UI is aimed towards a Modern Social-Media / iOS Style. Don't ask me why i didn't write an iOS-App directly (i like the web) :)
 
 
 ## Home Page
