@@ -4,6 +4,7 @@ import Image from "next/image";
 import Topbar from "@/components/Topbar";
 import {SearchIcon, ChevronRightIcon} from "lucide-react";
 import {useMemo, useState} from "react";
+import Link from "next/link";
 
 // Conversation list (mock data)
 
@@ -78,24 +79,26 @@ export default function Page() {
       {/* Conversation list */}
       <div className="flex-1 overflow-auto">
         {filtered.map((c) => (
-          <button key={c.id} className="w-full text-left px-4 py-3 border-b border-background-border flex items-center gap-3 hover:bg-accent/30">
-            <Image src={c.imageUrl} alt={c.name} width={48} height={48} className="h-12 w-12 rounded-full object-cover" />
-            <div className="min-w-0 flex-1">
-              <div className="flex items-center justify-between">
-                <span className="font-semibold text-sm truncate pr-2">{c.name}</span>
-                <span className="text-[11px] text-foreground/60 whitespace-nowrap">{formatTime(c.ts)}</span>
+          <Link key={c.id} href={`/chat/${c.id}`} className="w-full block px-4 py-3 border-b border-background-border">
+            <div className="flex items-center gap-3 hover:bg-accent/30 -mx-4 px-4 py-0.5">
+              <Image src={c.imageUrl} alt={c.name} width={48} height={48} className="h-12 w-12 rounded-full object-cover" />
+              <div className="min-w-0 flex-1">
+                <div className="flex items-center justify-between">
+                  <span className="font-semibold text-sm truncate pr-2">{c.name}</span>
+                  <span className="text-[11px] text-foreground/60 whitespace-nowrap">{formatTime(c.ts)}</span>
+                </div>
+                <div className="text-xs text-foreground/70 truncate pr-8">{c.lastMessage}</div>
               </div>
-              <div className="text-xs text-foreground/70 truncate pr-8">{c.lastMessage}</div>
+              <div className="ml-2 shrink-0 flex items-center gap-2">
+                {c.unread ? (
+                  <span className="min-w-5 h-5 px-1 rounded-full bg-primary text-white text-[10px] flex items-center justify-center">
+                    {c.unread}
+                  </span>
+                ) : null}
+                <ChevronRightIcon className="h-4 w-4 text-foreground/40" />
+              </div>
             </div>
-            <div className="ml-2 shrink-0 flex items-center gap-2">
-              {c.unread ? (
-                <span className="min-w-5 h-5 px-1 rounded-full bg-primary text-white text-[10px] flex items-center justify-center">
-                  {c.unread}
-                </span>
-              ) : null}
-              <ChevronRightIcon className="h-4 w-4 text-foreground/40" />
-            </div>
-          </button>
+          </Link>
         ))}
 
         {filtered.length === 0 && (
