@@ -22,8 +22,10 @@ const conversations = [
   },
 ];
 
-export default function Page({ params }: { params: { id: string } }) {
-  const convo = conversations.find((c) => c.id === params.id);
+export default async function Page({ params } : { params: Promise<{ id: string }>}) {
+    const { id } = await params
+
+  const convo = conversations.find((c) => c.id === id);
 
   return (
     <div className="min-h-screen flex flex-col">
@@ -42,7 +44,7 @@ export default function Page({ params }: { params: { id: string } }) {
           className="h-9 w-9 rounded-full object-cover"
         />
         <div className="min-w-0">
-          <div className="font-semibold text-sm truncate">{convo?.name ?? `Unterhaltung ${params.id}`}</div>
+          <div className="font-semibold text-sm truncate">{convo?.name ?? `Unterhaltung ${id}`}</div>
           <div className="text-[11px] text-foreground/60">Demo-Chat</div>
         </div>
       </div>

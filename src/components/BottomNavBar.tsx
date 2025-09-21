@@ -41,7 +41,7 @@ const BottomNavBar = () => {
   const pathname = usePathname();
 
   return (
-    <nav className="fixed bottom-0 left-0 right-0 border-background-border border-2 h-16 flex items-center justify-around px-2 z-50 bg-background">
+    <nav className="fixed bottom-0 pb-4 left-0 right-0 border-background-border border-2 h-20 flex items-center justify-around px-2 z-50 bg-background">
 
       {navItems.map((item, index) => (
           <Link href={item.href} className={`flex flex-col items-center justify-center w-full h-full ${pathname === item.href ? 'text-primary font-medium' : 'text-gray-500'}`} key={index}>
