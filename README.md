@@ -14,6 +14,8 @@ A Social-Media like Marketplace where Companies can offer and trade with their u
 
 With the slogan "Too much to loose" the App aims to solve the problem of Companies wasting unused energy they produce.
 
+In the End the Team got the 4th Place with their idea.
+
 
 ## User Interface / Design
 
