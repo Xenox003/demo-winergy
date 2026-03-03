@@ -5,7 +5,7 @@ This is a Next.js 15 Based Application created for the [YES! Contest](https://yo
 This app does not provide any working or functional backend and uses loads of Mock Data.
 This app is no working product - it is built to showcase the concept.
 
-Available under https://winergy.demo.jxdev.de
+Available under https://winergy.demo.jn-services.de
 
 ## The Concept
 
